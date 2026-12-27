@@ -40,3 +40,6 @@ The tools cannot submit a quote, edit the website or access customer information
 
 
 APD is also on [Hugging Face](https://huggingface.co/Advancedpainting).
+
+
+Follow APD on [X](https://x.com/advanced_paint), [TikTok](https://www.tiktok.com/@advanced.painting) and [Pinterest](https://www.pinterest.com/advance_painting/).
