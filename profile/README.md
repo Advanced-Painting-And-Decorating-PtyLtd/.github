@@ -37,3 +37,6 @@ The response lists example suburbs and links to the full directory. For a specif
 The tools cannot submit a quote, edit the website or access customer information. Please use our contact form for private project details.
 
 [Server discovery card](https://www.apdrenovations.com.au/.well-known/mcp/server-card.json)
+
+
+APD is also on [Hugging Face](https://huggingface.co/Advancedpainting).
